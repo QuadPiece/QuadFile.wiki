@@ -40,4 +40,36 @@ Simple enough, this is the folder where files will be stored after they're uploa
 
 # ALLOW_ALL_FILES
 
-`config["ALLOW_ALL_FILES` = `True/False`
+`config["ALLOW_ALL_FILES"]` = `True/False`
+
+Don't think I need to explain this one
+
+# ALLOWED_EXTENSIONS
+
+`config["ALLOWED_EXTENSIONS"]` = `List`
+
+If `config["ALLOW_ALL_FILES"]` is set to false, only file extensions in this list will be accepted
+
+# DELETE_FILES
+
+`config["DELETE_FILES"]` = `True/False`
+
+If set to true, files will be deleted after they haven't been accessed in a while
+
+# TIME
+
+`config["TIME"]` = `int`
+
+The amount of time (in seconds) a file can exist without being viewed, afterwards it will be deleted
+
+# CLEAN_INTERVAL
+
+`config["CLEAN_INTERVAL"]` = `int`
+
+The amount of time (in seconds) to wait between each run of the cleaner. Low traffic sites can set this to a high number, like a week to cause less load. Higher traffic should probably use a lower number, like an hour or two to avoid the disk filling up accidentally.
+
+# SITE_DATA
+
+`config["SITE_DATA"]` = `see sample`
+
+A tuple of strings, these are only used to render web templates.
